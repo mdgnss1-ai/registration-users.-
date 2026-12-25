@@ -1,0 +1,16 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Runtime user data and local editor state
+data/
+.aistudio/
+.idea/
